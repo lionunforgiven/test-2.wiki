@@ -1,3 +1,3 @@
 Links to pages
 
-[Install](url)
+[Install](https://github.com/lionunforgiven/test-2/wiki/Installation-test#installing)
